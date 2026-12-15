@@ -12,7 +12,7 @@ This is either historically important preservation work or we've completely lost
 
 ## Who's This For?
 
-**Hobbyists** — You enjoy retrocomputing. You've done 6502, Z80, maybe some PDP-11. You thought "what's the most obscure thing I could possibly program?" and somehow ended up here. Welcome. I sure ac heck don't judge.
+**Hobbyists** — You enjoy retrocomputing. You've done 6502, Z80, maybe some PDP-11. You thought "what's the most obscure thing I could possibly program?" and somehow ended up here. Welcome. I sure as heck don't judge.
 
 **Academics** — You're researching historical computing, cold war technology, or the remarkable longevity of safety-critical systems. The D17B predates structured programming, high-level languages in embedded systems, and the general consensus that maybe nuclear weapons shouldn't run on computers with rotating disc memory. There's a thesis in there somewhere.
 
