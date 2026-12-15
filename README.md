@@ -12,7 +12,7 @@ This is either historically important preservation work or we've completely lost
 
 ## Who's This For?
 
-**Hobbyists** — You enjoy retrocomputing. You've done 6502, Z80, maybe some PDP-11. You thought "what's the most obscure thing I could possibly program?" and somehow ended up here. Welcome. We don't judge.
+**Hobbyists** — You enjoy retrocomputing. You've done 6502, Z80, maybe some PDP-11. You thought "what's the most obscure thing I could possibly program?" and somehow ended up here. Welcome. I sure ac heck don't judge.
 
 **Academics** — You're researching historical computing, cold war technology, or the remarkable longevity of safety-critical systems. The D17B predates structured programming, high-level languages in embedded systems, and the general consensus that maybe nuclear weapons shouldn't run on computers with rotating disc memory. There's a thesis in there somewhere.
 
@@ -122,7 +122,7 @@ The D37C added hardware division. The D17B had to do it in software. Imagine exp
 make
 ```
 
-If that doesn't work, you'll need a C compiler. We recommend anything from after 1970. The irony of building this with modern tools is not lost on us.
+If that doesn't work, you'll need a C compiler. We recommend anything from after 1970. please dont ask the USAF what they have.
 
 ## Output Format
 
@@ -168,7 +168,3 @@ Copyright 2025 Zane Hambly
 
 Apache 2.0 — See [LICENSE](LICENSE) for details.
 
----
-
-*"Writing an assembler for nuclear missile guidance computers is a completely normal hobby."*
-— Nobody, ever
